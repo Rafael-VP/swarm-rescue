@@ -1,11 +1,9 @@
-from swarm_rescue.solutions.my_drone_random import MyDroneRandom
+from swarm_rescue.solutions.rescue_drone import RescueDrone
 
 
-class MyDroneEval(MyDroneRandom):
+class MyDroneEval(RescueDrone):
     """
-    Evaluation drone class that inherits from MyDroneRandom.
-
-    This class can be extended to implement custom evaluation logic.
+    Evaluation drone class: the team's rescue drone.
     """
 
     pass

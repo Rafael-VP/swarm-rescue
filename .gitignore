@@ -77,3 +77,6 @@ MANIFEST
 
 # Timestamped benchmark output files from bench_ray_compute
 *_bench_ray_compute_result*.txt
+
+# team evaluation outputs
+team_tools/results/
