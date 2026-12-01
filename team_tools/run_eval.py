@@ -43,6 +43,11 @@ def find_map_class(name):
         mod = importlib.import_module(f"swarm_rescue.maps.{info.name}")
         if hasattr(mod, name):
             return getattr(mod, name)
+    # Our own test maps (mirrored variants), kept out of the simulator package.
+    sys.path.insert(0, str(ROOT / "team_tools"))
+    import test_maps
+    if hasattr(test_maps, name):
+        return getattr(test_maps, name)
     raise ValueError(f"unknown map {name}")
 
 

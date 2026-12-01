@@ -1,0 +1,19 @@
+# The first-evaluation part of config/intermediate_eval_plan.yml (the organizers'
+# plan): MapIntermediate01, 3 rounds without zones and 3 rounds with the
+# no-GPS zone. Run it with the official launcher:
+#   .venv/bin/python src/swarm_rescue/launcher.py --headless --config team_tools/intermediate01_plan.yml --seed 42
+# The PDF report is written to ~/results_swarm_rescue/.
+
+stat_saving_enabled: true
+video_capture_enabled: false
+
+evaluation_plan:
+  - map_name: MapIntermediate01
+    nb_rounds: 3
+    config_weight: 1
+    zones_config: []
+
+  - map_name: MapIntermediate01
+    nb_rounds: 3
+    config_weight: 1
+    zones_config: [NO_GPS_ZONE]
